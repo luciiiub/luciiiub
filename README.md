@@ -31,18 +31,6 @@
 
 </div>
 
-## Social Media
-
-<div align="left">
-<a href="https://play.unity.com/en/user/fc833dc5-b81c-48e7-ae6f-a9084cdcfeb8" target="_blank">
-<img alt="Unity logo" src="https://img.shields.io/badge/UnityPlay-FFFFFF?style=for-the-badge&logo=Unity&logoColor=000000">
-</a>
-<br> 
-<a href="https://open.spotify.com/user/nf97u786mlwxtkeybv7fp7imf?si=92a7c260e47a437a">
-<img alt="Spotify logo" src="https://img.shields.io/badge/Spotify-FFFFFF?style=for-the-badge&logo=Spotify&logoColor=1DB954">
-</a>
-</div>
-
 ##
 
 ![snake gif](https://github.com/luciiiub/luciiiub/blob/output/github-snake-dark.svg)
